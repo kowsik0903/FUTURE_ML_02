@@ -67,7 +67,7 @@ User enters a support ticket description.
 ## 📸 Screenshots
 
 ### 🖥️ App Interface
-![App UI](./Support_Ticket_classifier.png)
+![App UI](Support_Ticket_Classifier.png)
 
 ---
 ## Author
